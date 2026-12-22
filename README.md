@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jordanallenlewis/rushes"><img src="assets/profile/tile-rushes.svg" width="100%" alt="Rushes: the open-source AI video editor for your own GPU. Steer every edit, or let it run."></a><br>
-  <a href="https://github.com/jordanallenlewis/sealmark"><img src="assets/profile/tile-sealmark.svg" width="50%" alt="Sealmark runs behavioral tests on MCP servers."></a><a href="https://github.com/jordanallenlewis/ccrig"><img src="assets/profile/tile-ccrig.svg" width="50%" alt="CCRig shows your Claude Code limits coming."></a>
+  <a href="https://github.com/jordanallenlewis/rushes"><img src="assets/profile/card-rushes.svg" width="100%" alt="Rushes: the open-source AI video editor for your own GPU. Steer every edit, or let it run."></a><br>
+  <a href="https://github.com/jordanallenlewis/sealmark"><img src="assets/profile/card-sealmark.svg" width="50%" alt="Sealmark runs behavioral tests on MCP servers."></a><a href="https://github.com/jordanallenlewis/ccrig"><img src="assets/profile/card-ccrig.svg" width="50%" alt="CCRig shows your Claude Code limits coming."></a>
 </p>
 
 <p align="center">
