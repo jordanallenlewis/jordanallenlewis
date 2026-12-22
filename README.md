@@ -1,7 +1,5 @@
 <a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=hero"><img src="assets/profile/hero.svg" width="100%" alt="Jordan Allen Lewis, San Francisco Bay Area"></a>
 
-<p align="center">In my own time I build open-source tools for <a href="https://github.com/jordanallenlewis/rushes">video</a> and <a href="https://github.com/jordanallenlewis/sealmark">coding agents</a>.</p>
-
 <p align="center">
   <a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">jordanallenlewis.com</a> &nbsp;·&nbsp;
   <a href="https://rushes.cloud/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">rushes.cloud</a> &nbsp;·&nbsp;
