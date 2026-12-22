@@ -1,13 +1,26 @@
-<a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=hero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Jordan Allen Lewis, data platform engineer in the San Francisco Bay Area, next to his JAL cube logo floating in ASCII characters. In his own time he builds open-source tools: a local AI video editor, behavioral tests for MCP servers, and small utilities for coding agents."></picture></a>
+<a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=hero"><img src="assets/hero.svg" width="100%" alt="Jordan Allen Lewis, San Francisco Bay Area"></a>
 
-<p align="center"><a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">jordanallenlewis.com</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@JordanAllenLewis">YouTube</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jordanallenlewis">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/sponsors/jordanallenlewis">Sponsor</a></p>
+<p align="center">I'm a data platform engineer. In my own time I build open-source tools for <a href="https://github.com/jordanallenlewis/rushes">video</a> and <a href="https://github.com/jordanallenlewis/sealmark">coding agents</a>.</p>
 
-<p align="center"><a href="https://github.com/jordanallenlewis/rushes"><img src="assets/tile-rushes-media.svg" width="846" alt="Rushes: open-source AI video editor that runs on your own machine and GPU. A split frame shows a raw interview take next to the same moment edited by Rushes, with a softly blurred background, a slow push-in and captions."></a><a href="https://github.com/jordanallenlewis/sealmark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-sealmark-dark.svg"><img src="assets/tile-sealmark-light.svg" width="423" alt="Sealmark: behavioral tests for MCP servers, with fixed probes, real side effects and an A-F grade."></picture></a><a href="https://github.com/jordanallenlewis/ccrig"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-ccrig-dark.svg"><img src="assets/tile-ccrig-light.svg" width="423" alt="CCRig: a status line and usage-limit guardian for Claude Code."></picture></a><a href="https://github.com/jordanallenlewis/pokemmo-controller"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pokemmo-controller-dark.svg"><img src="assets/tile-pokemmo-controller-light.svg" width="423" alt="PokeMMO Controller: play PokeMMO from the couch with an Xbox, PlayStation or Switch Pro controller."></picture></a><a href="https://github.com/jordanallenlewis/WindwardUI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-windwardui-dark.svg"><img src="assets/tile-windwardui-light.svg" width="423" alt="WindwardUI: a WoW Forever addon that arranges and scales your UI for any screen and aspect ratio."></picture></a></p>
+<p align="center">
+  <a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">jordanallenlewis.com</a> &nbsp;·&nbsp;
+  <a href="https://rushes.cloud/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">rushes.cloud</a> &nbsp;·&nbsp;
+  <a href="https://sealmark.dev/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">sealmark.dev</a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@JordanAllenLewis">YouTube</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/jordanallenlewis">LinkedIn</a>
+</p>
 
-<p align="center"><sub>Rushes welcomes contributors: <a href="https://github.com/jordanallenlewis/rushes/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22">good first issues</a> &nbsp;·&nbsp; <a href="https://github.com/jordanallenlewis/rushes/discussions">Discussions</a></sub></p>
+<p align="center">
+  <a href="https://github.com/jordanallenlewis/rushes"><img src="assets/tile-rushes.svg" width="100%" alt="Rushes: open-source AI video editing on your own GPU. Steer it, or let it run."></a><br>
+  <a href="https://github.com/jordanallenlewis/sealmark"><img src="assets/tile-sealmark.svg" width="50%" alt="Sealmark tests what your MCP server actually does."></a><a href="https://github.com/jordanallenlewis/ccrig"><img src="assets/tile-ccrig.svg" width="50%" alt="CCRig shows your Claude Code limits before you hit them."></a>
+</p>
 
-<!-- SUPPORTERS: uncomment when the first sponsor arrives. Company logos (light/dark) on the first row, people as 36 px avatars on the second.
-<p align="center"><sub>Rushes stays free and open because of them</sub></p>
-<p align="center"><a href="https://github.com/LOGIN"><img src="https://github.com/LOGIN.png?size=72" width="36" height="36" alt="LOGIN" title="LOGIN"></a></p>
-<p align="center"><sub><a href="https://github.com/sponsors/jordanallenlewis">Become a sponsor</a></sub></p>
+<p align="center">
+  <a href="https://github.com/sponsors/jordanallenlewis"><img src="assets/sponsor.svg" alt="Sponsor Jordan Allen Lewis on GitHub"></a><br>
+  <sub>Sponsors keep Rushes free and open. Want to help build it? Start with a <a href="https://github.com/jordanallenlewis/rushes/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22">good first issue</a>.</sub>
+</p>
+
+<!-- SUPPORTERS: uncomment when the first sponsor arrives. Company logos (light/dark) on the first row, people as 32 px avatars on the second.
+<p align="center"><strong>Thanks to everyone who supports Rushes</strong></p>
+<p align="center"><a href="https://github.com/LOGIN"><img src="https://github.com/LOGIN.png?size=72" width="32" height="32" alt="LOGIN" title="LOGIN"></a></p>
 -->
