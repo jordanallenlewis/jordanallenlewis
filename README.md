@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jordanallenlewis/rushes"><img src="assets/profile/card-rushes.svg" width="100%" alt="Rushes: the open-source AI video editor for your own GPU. Steer every edit, or let it run."></a><br>
+  <a href="https://github.com/jordanallenlewis/rushes"><img src="assets/profile/rushes-loop.webp" width="100%" alt="Rushes, the open-source AI video editor for your own GPU. The dull parts of a long recording drop out, a pointer pulls a moment back, and a dancer becomes an upright video."></a><br>
   <a href="https://github.com/jordanallenlewis/sealmark"><img src="assets/profile/card-sealmark.svg" width="50%" alt="Sealmark runs behavioral tests on MCP servers."></a><a href="https://github.com/jordanallenlewis/ccrig"><img src="assets/profile/card-ccrig.svg" width="50%" alt="CCRig shows your Claude Code limits coming."></a>
 </p>
 
