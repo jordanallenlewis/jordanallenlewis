@@ -1,11 +1,11 @@
 <a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=hero"><img src="assets/profile/hero.svg" width="100%" alt="Jordan Allen Lewis, San Francisco Bay Area"></a>
 
 <p align="center">
-  <a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">jordanallenlewis.com</a> &nbsp;·&nbsp;
-  <a href="https://rushes.cloud/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">rushes.cloud</a> &nbsp;·&nbsp;
-  <a href="https://sealmark.dev/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">sealmark.dev</a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@JordanAllenLewis">YouTube</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/jordanallenlewis">LinkedIn</a>
+  <a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">jordanallenlewis.com</a>&nbsp;&nbsp;
+  &nbsp;&nbsp;<a href="https://rushes.cloud/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">rushes.cloud</a>&nbsp;&nbsp;
+  &nbsp;&nbsp;<a href="https://sealmark.dev/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">sealmark.dev</a>&nbsp;&nbsp;
+  &nbsp;&nbsp;<a href="https://www.youtube.com/@JordanAllenLewis">YouTube</a>&nbsp;&nbsp;
+  &nbsp;&nbsp;<a href="https://www.linkedin.com/in/jordanallenlewis">LinkedIn</a>
 </p>
 
 <p align="center">
