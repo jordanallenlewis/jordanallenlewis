@@ -1,4 +1,4 @@
-<a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=hero"><img src="assets/profile/hero.svg" width="100%" alt="Jordan Allen Lewis, San Francisco Bay Area"></a>
+<a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=hero"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/banner-still.webp"><source media="(max-width: 700px)" srcset="assets/profile/banner-phone.webp"><img src="assets/profile/banner.webp" width="100%" alt="Jordan Allen Lewis, San Francisco Bay Area. The JAL cube rises and turns on a field of metal columns moved by San Francisco tide readings."></picture></a>
 
 <p align="center">
   <a href="https://jordanallenlewis.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=links">jordanallenlewis.com</a>&nbsp;&nbsp;
