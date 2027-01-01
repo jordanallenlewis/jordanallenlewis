@@ -1,6 +1,7 @@
 // The profile banner in motion. A month of San Francisco water levels in metal columns around the
 // JAL cube. Time runs forward one lunar day (24 h 50 min) per loop, the cube rises on the water,
-// turns once and settles back. Frame 0 is the still banner.
+// turns once and settles back. Frame 0 is the still banner, with the
+// cube further right to leave room for the name.
 //
 // Orthographic studio. Units are pixels at the nominal cover size.
 // +X right, +Y down the frame, +Z toward the camera.
@@ -611,7 +612,7 @@ int main(int argc,char** argv){
     string dir=argv[4];
     int frames=atoi(argv[5]),first=atoi(argv[6]),end=atoi(argv[7]);
     width=1584;height=396;
-    cx=width*.632f;cy=height*.492f;
+    cx=width*.82f;cy=height*.492f;
     radius=height*.201f;
     ifstream table(dir+"/water");
     for(float& v:input)table>>v;

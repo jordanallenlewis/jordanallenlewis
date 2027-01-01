@@ -1,17 +1,20 @@
 """Build the moving banner at the top of the profile.
 
-    py -3.11 scripts/banner/build.py            (needs g++, ffmpeg, pillow)
+    py -3.11 scripts/banner/build.py            (needs g++, ffmpeg, Chrome, pillow)
 
 Renders one 12 second loop at 3840 x 960, then writes
     assets/profile/banner.webp         1692 px, the README header
-    assets/profile/banner-phone.webp   800 px, cropped closer to the cube
+    assets/profile/banner-phone.webp   800 px, cropped closer to the cube, the name on two lines
     assets/profile/banner-still.webp   for readers who prefer reduced motion
-    build/banner-master.mp4            3840 x 960, not committed
+    build/banner-master.mp4            3840 x 960 without lettering, not committed
+
+The name and place are drawn from text.svg and text-phone.svg. Pass --encode to change only those.
 
 Water levels: NOAA station 9414290, San Francisco, January 2025, hourly, metres above MLLW.
 The picture interprets those readings. NOAA does not endorse it.
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -92,6 +95,20 @@ def frames(source, crop, size):
         yield Image.frombytes("RGB", size, data)
 
 
+def lettering(name, size):
+    """Draw one of the text files with a clear background."""
+    chrome = os.environ.get("CHROME", "C:/Program Files/Google/Chrome/Application/chrome.exe")
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+        page, shot = Path(tmp) / "page.html", Path(tmp) / "text.png"
+        svg = (HERE / name).read_text(encoding="utf8")
+        page.write_text(f"<style>*{{margin:0}}svg{{display:block;width:{size[0]}px;height:{size[1]}px}}</style>{svg}", encoding="utf8")
+        subprocess.run([chrome, "--headless=new", "--hide-scrollbars", "--default-background-color=00000000",
+                        f"--user-data-dir={tmp}/chrome", f"--window-size={size[0]},{max(size[1], 600)}",
+                        f"--screenshot={shot}", page.as_uri()], check=True, stderr=subprocess.DEVNULL)
+        with Image.open(shot) as image:
+            return image.convert("RGBA").crop((0, 0, *size))
+
+
 def card(image, inset, radius):
     """Rounded corners and side margins, like the project cards below it."""
     big = Image.new("L", (image.width * 4, image.height * 4))
@@ -102,8 +119,9 @@ def card(image, inset, radius):
     return image
 
 
-def webp(name, source, crop, size, inset, radius, quality, limit):
-    shots = [card(f, inset, radius) for f in frames(source, crop, size)]
+def webp(name, text, source, crop, size, inset, radius, quality, limit):
+    words = lettering(text, size)
+    shots = [card(Image.alpha_composite(f.convert("RGBA"), words), inset, radius) for f in frames(source, crop, size)]
     assert len(shots) == FRAMES
     target = OUT / name
     while True:
@@ -119,6 +137,6 @@ if __name__ == "__main__":
     video = BUILD / "banner-master.mp4"
     if "--encode" not in sys.argv:
         video = master()
-    still = webp("banner.webp", video, "3840:960:0:0", (1692, 423), 10, 32, 62, LIMIT)
+    still = webp("banner.webp", "text.svg", video, "3840:960:0:0", (1692, 423), 10, 32, 62, LIMIT)
     still.save(OUT / "banner-still.webp", quality=92, method=6)
-    webp("banner-phone.webp", video, "2400:960:1228:0", (800, 320), 5, 15, 50, PHONE_LIMIT)
+    webp("banner-phone.webp", "text-phone.svg", video, "2400:960:1440:0", (800, 320), 5, 15, 50, PHONE_LIMIT)
