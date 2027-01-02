@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/UCszLqtZxlY"><picture><source media="(max-width: 700px)" srcset="assets/profile/meet-rushes-phone.webp"><img src="assets/profile/meet-rushes.webp" width="98.8%" alt="Meet Rushes, free and open source, an AI video editor. Film clips circle a black hole. Watch the film."></picture></a>
+  <a href="https://youtu.be/vLSzfy7CbiM"><picture><source media="(max-width: 700px)" srcset="assets/profile/meet-rushes-phone.webp"><img src="assets/profile/meet-rushes.webp" width="98.8%" alt="Meet Rushes, free and open source, an AI video editor. Film clips circle a black hole. Watch the film."></picture></a>
 </p>
 
 <p align="center">
