@@ -1,6 +1,6 @@
-"""Draw the project cards, the link buttons and the caption bar of the Rushes film.
+"""Draw the project cards, the link buttons and the frame of the Rushes card.
 
-    python scripts/cards.py GEIST.woff2 GEIST_MONO.woff2        (needs fonttools, brotli)
+    python scripts/cards.py GEIST.woff2 GEIST_MONO.woff2 [THUMBNAIL.jpg]       (needs fonttools, brotli)
 
 All lettering becomes outlines, so it looks the same on every computer. The fonts are the variable
 Geist and Geist Mono (SIL Open Font License 1.1). The numbers on the cards are the examples from each README.
@@ -130,12 +130,18 @@ def button(name, icon, words, label=None):
     )
 
 
-def caption():
-    """The bar under the Rushes film, drawn at 836 px; scripts/rushes-film.sh puts it on the picture."""
-    Path(sys.argv[3]).write_text(
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 836 64"><defs>{STEEL}</defs><rect width="836" height="64" fill="url(#bg)"/><rect width="836" height="64" fill="url(#lit)"/>'
-        + t("Rushes", 20, 30, 22, WHITE, 600, track=-0.015) + t("The open source AI video editor that runs on your own computer", 20, 51, 14.2, SOFT, 450)
-        + f'<g transform="translate(700 25)"><path d="M0 0V16L13 8Z" fill="{WHITE}"/>' + t("Watch the film", 21, 12.8, 13.8, WHITE, 580) + "</g></svg>"
+def rushes():
+    """The Rushes card: as wide as the two cards together, with the thumbnail of the launch film as its picture.
+    Written as an SVG beside argv[3] (the thumbnail); a browser draws it at twice its size for card-rushes.webp."""
+    w, pic, h = 836, 470, 528
+    bar = t("Rushes", 18, pic + 27, 19, WHITE, 600, track=-0.015) + t("Edits your videos on your own computer with local AI models", 18, pic + 45.5, 12.2, SOFT, 450)
+    bar += t("GitHub", w - 18, pic + 27, 12.2, ICE, 550, anchor="end")
+    film = Path(sys.argv[3])
+    film.with_name("card-rushes.svg").write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="846" height="536" viewBox="0 0 846 536"><defs>{STEEL}<clipPath id="c"><rect width="{w}" height="{h}" rx="14"/></clipPath></defs>'
+        f'<g transform="translate(5 4)"><g clip-path="url(#c)"><rect width="{w}" height="{h}" fill="url(#bg)"/><rect width="{w}" height="{h}" fill="url(#lit)"/>'
+        f'<image href="{film.name}" width="{w}" height="{pic + .5}" preserveAspectRatio="xMidYMid slice"/><path d="M0 {pic}.500H{w}" stroke="#cfe2f5" stroke-opacity=".1"/>{bar}</g>'
+        f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="13.500" fill="none" stroke="url(#edge)"/></g></svg>\n'
     )
 
 
@@ -149,4 +155,4 @@ button("link-star", "star", "Star Rushes on GitHub")
 button("link-rushes", "site", "rushes.cloud")
 button("sponsor", "heart", "Sponsor", "Sponsor Jordan Allen Lewis on GitHub")
 if len(sys.argv) > 3:
-    caption()
+    rushes()

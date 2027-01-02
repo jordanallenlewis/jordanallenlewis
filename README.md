@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jordanallenlewis/rushes"><img src="assets/profile/rushes-thumbnail.jpg" width="98.8%" alt="Rushes, the open source AI video editor. Star it on GitHub."></a>
+  <a href="https://github.com/jordanallenlewis/rushes"><img src="assets/profile/card-rushes.webp" width="100%" alt="Rushes, the open source AI video editor. It edits your videos on your own computer with local AI models. Star it on GitHub."></a>
 </p>
 
 <p align="center">
