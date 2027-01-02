@@ -30,4 +30,4 @@ for i, (_, data) in enumerate(frames):  # one whole picture after the other, no 
 Path(out).write_bytes(b"RIFF" + (len(body) + 4).to_bytes(4, "little") + b"WEBP" + body)
 P
 }
-make 1672 ${Q:-42} card-rushes.webp & make 900 ${QP:-40} card-rushes-phone.webp & wait; ls -la "$out"/card-rushes*.webp; rm -r "$t"
+make 1672 ${Q:-42} meet-rushes.webp & make 900 ${QP:-40} meet-rushes-phone.webp & wait; ls -la "$out"/meet-rushes*.webp; rm -r "$t"
