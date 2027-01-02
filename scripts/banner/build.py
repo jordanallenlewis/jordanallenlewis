@@ -8,7 +8,7 @@ Renders one 12 second loop at 3840 x 960, then writes
     assets/profile/banner-still.webp   for readers who prefer reduced motion
     build/banner-master.mp4            3840 x 960 without lettering, not committed
 
-The name and place are drawn from text.svg and text-phone.svg. Pass --encode to change only those.
+The name and place are drawn from text.svg and text-phone.svg (lettering.py, in Inter). Pass --encode to change only those.
 
 Water levels: NOAA station 9414290, San Francisco, January 2025, hourly, metres above MLLW.
 The picture interprets those readings. NOAA does not endorse it.
