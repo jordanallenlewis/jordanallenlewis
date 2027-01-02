@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/UCszLqtZxlY"><picture><source media="(max-width: 700px)" srcset="assets/profile/card-rushes-phone.webp"><img src="assets/profile/card-rushes.webp" width="98.8%" alt="Meet Rushes, the open source AI video editor. Scenes from the launch film: a speaker is cut out of the room and talks in front of a moon, a gloved hand turns a dial marked Taste, a pilot looks out at the Earth. Watch the film."></picture></a>
+  <a href="https://youtu.be/UCszLqtZxlY"><picture><source media="(max-width: 700px)" srcset="assets/profile/card-rushes-phone.webp"><img src="assets/profile/card-rushes.webp" width="98.8%" alt="Meet Rushes, free and open source, an AI video editor. Film clips circle a black hole. Watch the film."></picture></a>
 </p>
 
 <p align="center">
